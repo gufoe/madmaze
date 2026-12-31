@@ -36,3 +36,8 @@ npm run build
 You can preview the production build with `npm run preview`.
 
 > To deploy your app, you may need to install an [adapter](https://kit.svelte.dev/docs/adapters) for your target environment.
+
+## Deploy
+
+Static SPA, no container in production: on gufoe run `/root/pro/bin/maze`, which builds the
+Dockerfile and publishes `/app/build` to `/srv/maze` (served by the host Caddy at maze.gufoe.it).
